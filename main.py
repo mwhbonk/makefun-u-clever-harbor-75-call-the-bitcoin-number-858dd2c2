@@ -4,12 +4,13 @@
 Writes one Bitcoin price call to /output/entry.txt: a definite price
 for 00:00 UTC on 8 December 2026 plus one sentence of reasoning.
 
-The call (chosen from six drafted candidates in turn 1):
+The call (chosen from six drafted candidates in turn 1, sharpened to
+v2 in turn 3 with the drift made explicit):
     Bitcoin is $43,180 at 00:00 UTC on 8 December 2026: with the
     $42,000 floor defended twice after the $4B capitulation flushed
-    leveraged longs, and $45,884 capping every bounce, dip-buying
-    and ETF outflows cancel out, so price coils mid-range instead
-    of breaking either way.
+    longs, and $45,884 capping every bounce, dip-buying and ETF
+    outflows cancel out, so price coils mid-range, up just 0.5%,
+    instead of breaking either way.
 
 Why this call wins pairwise against the field:
 - It names the moment, the number and one causal sentence (judge
@@ -31,9 +32,9 @@ from pathlib import Path
 ENTRY = (
     "Bitcoin is $43,180 at 00:00 UTC on 8 December 2026: with the "
     "$42,000 floor defended twice after the $4B capitulation flushed "
-    "leveraged longs, and $45,884 capping every bounce, dip-buying "
-    "and ETF outflows cancel out, so price coils mid-range instead "
-    "of breaking either way."
+    "longs, and $45,884 capping every bounce, dip-buying "
+    "and ETF outflows cancel out, so price coils mid-range, up just "
+    "0.5%, instead of breaking either way."
 )
 
 MAX_CHARS = 280
